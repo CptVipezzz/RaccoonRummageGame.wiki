@@ -8,9 +8,9 @@
 * GameObject
 * SomeFile
 
-[Camel Case](https://en.wikipedia.org/wiki/Camel_case) would be used for variable names.
+[CamelCase](https://en.wikipedia.org/wiki/Camel_case) would be used for variable names.
 
-# Examples of Camel Case:
+# Examples of CamelCase:
 
 * someVariable
 * anoutherVariable
