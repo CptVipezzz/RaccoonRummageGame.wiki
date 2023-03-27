@@ -1,5 +1,4 @@
 [PascalCase](https://techterms.com/definition/pascalcase) would be used for classes, methods, functions, namespaces, file names, and script names.
-
 # Examples of PascalCase:
 
 * SomeFunction()
@@ -9,7 +8,6 @@
 * SomeFile
 
 [CamelCase](https://en.wikipedia.org/wiki/Camel_case) would be used for variable names.
-
 # Examples of CamelCase:
 
 * someVariable
