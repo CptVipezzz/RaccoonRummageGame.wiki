@@ -1,0 +1,7 @@
+Initially, the level design would be in an endless runner style (akin to old mobile games like Subway Surfers or Temple Run), where the player raccoon would run along a street bordered by suburban houses, bins, trees, and bushes. 
+The landscape itself doesn't change except for an increase in difficulty when bins and hiding places (trees, bushes, and bins) get sparser between houses. 
+Each new level has a sparser design, and the score was either calculated by the distance travelled, or simply the level reached.
+
+Upon revision, Raccoon Rummage developed into a more open-world/ explorative style game with changing landscapes, seasons, and animals. This option will give players a more engaging experience, as they aren't restricted to the same design every level. 
+For this version, players begin in suburbia with the same premise as the previous version, however can venture into the bordering forests/ environments near the houses to find food and seek out other wild animals (all while avoiding the domestic ones of course). 
+Players get a new score based on the food collected and their distance covered every time they play the game, and can keep track of their best with a leaderboard in the menu. 
