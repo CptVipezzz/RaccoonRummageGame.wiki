@@ -20,5 +20,6 @@
 
 * Comments are to be added BEFORE the relevant code
 * Variables, Classes etc are to be declared at the top of the code OR near the function/ method the needs it.
-* At the top of the the order of decliration will be Classes, Public Variables, Private Variables. 
+* At the top of the the order of decliration will be Classes, Public Variables, Private Variables [As show below]. 
+
 ![CodingStandards_1](https://user-images.githubusercontent.com/127725281/229274303-06c00e69-43e2-4173-a878-e3a4af015f28.jpg)
