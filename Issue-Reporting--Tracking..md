@@ -5,6 +5,7 @@ Describe the Bug:- A clear and concise description of what the bug is.
 Version:- In which version/build of the game did this happen? Your builds should be somehow labelled - possibly just .exe name.
 
 To Reproduce:- Steps to reproduce the behaviour. 
+
 For example:
 
 * Go to '...'
