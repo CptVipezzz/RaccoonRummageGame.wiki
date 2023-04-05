@@ -17,8 +17,8 @@ The day time colour palette is not restricted to only these colours, but primari
 ![image](https://user-images.githubusercontent.com/127725426/229991225-1e3d4e9a-daf9-4356-98b5-f2774f30fe94.png)
 
 The night time colour palette consists of a mixture of blue, green, and purple hues. Again, these colours are not limited, as long as you choose hues similar to these colours to stick with the style guide.
-![image](https://user-images.githubusercontent.com/127725426/229996042-d630bef8-0860-4691-a054-40ca3451a544.png)
 
+![image](https://user-images.githubusercontent.com/127725426/229996122-8531945b-0762-430a-ba88-b0d0add899d7.png)
 
 This is the colour palette for the raccoon character. Unlike the other colour palettes, these are set and cannot be changed. The colours resemble a raccoons fur coat, and is easily seen through day but harder to see at night (which is the intention).
 ![image](https://user-images.githubusercontent.com/127725426/229991393-40f97026-cf83-49cb-ba70-7a808b6af56e.png)
