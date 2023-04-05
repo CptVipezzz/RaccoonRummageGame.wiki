@@ -31,7 +31,7 @@ Other animals include:
 * Buildings (office, shops, bakeries etc.)
 
 ## Animation list
-****Character animations:
+Character animations:
 * Raccoon running
 * Raccoon rummaging
 * Raccoon sitting
