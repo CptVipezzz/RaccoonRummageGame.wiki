@@ -42,7 +42,7 @@ Character animations:
 * Score status (amount of rubbish accumulated)
 * Stealth meter
 
-## UI menus:
+## UI menus
 * Title menu
 * Options menu?
 * Pause menu?
