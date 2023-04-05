@@ -1,14 +1,26 @@
 # 3D Models
 ## Model style guide
+## Technical
+* Polygon count: 200 - 2,000 poly count to keep the guidelines of the low-poly style
+## Scaling
+* Scaling will be changed according to other objects in Unity 
+* The 3D models are made in Maya first, transferred to Unity where scaling is adjusted
+## Overall Style
+* Low Poly and "simple"
+* Minimalistic, with straightforward colours and geometry
+* Simple, block colour with Lambert shaders added to 3D models to create a minimalistic style. 
+![image](https://user-images.githubusercontent.com/127725426/229990592-a46e5d41-c52f-4027-b557-e17af1db1dcb.png)
+## Colour Palette
+Here are a series of colour palettes depending on the time of day and characters. 
 
-Simple low poly style.
-Keep to between 200-2000 poly count
+The day time colour palette is not restricted to only these colours, but primarily they will be soft nature-based colours, consisting heavily of different shades of greens, browns, orange and blues. Almost pastel-like.
+![image](https://user-images.githubusercontent.com/127725426/229991225-1e3d4e9a-daf9-4356-98b5-f2774f30fe94.png)
 
-character style
+The night time colour palette consists of a mixture of blue, green, and purple hues. Again, these colours are not limited, as long as you choose hues similar to these colours to stick with the style guide.
+![image](https://user-images.githubusercontent.com/127725426/229991322-fa25f312-f6d6-4852-b0cb-85cbcacf8d28.png)
 
-food assets style
+This is the colour palette for the raccoon character. Unlike the other colour palettes, these are set and cannot be changed. The colours resemble a raccoons fur coat, and is easily seen through day but harder to see at night (which is the intention).
+![image](https://user-images.githubusercontent.com/127725426/229991393-40f97026-cf83-49cb-ba70-7a808b6af56e.png)
 
-environment assets style
-
-
+Other colours included for the rest of the assets consist of bright vibrant colours for buildings, food assets, and environmental assets. 
 # 2D Art
