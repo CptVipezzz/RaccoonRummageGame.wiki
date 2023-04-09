@@ -8,16 +8,33 @@ Other animals include:
 * Red Panda
 * Fox
 * Rats
+# Birds
 
-## Props/Interactable
-* Rubbish
-* food such as:
-* Junk food (burgers, Chicken, coke cans)
-* Fruits (bananas, apples, oranges, pears, watermelon etc.)
-* Bones of food such as fish, chicken
-* empty cans/bottles
-* garbage bags
-* big garbage bins
+## Food
+* Burger
+# Fries
+# Pizza
+# Donut
+# Steak
+# Banana
+# Pear
+# Apple
+# Chicken bones
+# Fish bones
+# Apple core
+# Banana peel
+
+## Other Interactable Props
+# Small household garbage bins
+# Large industrial style garbage bins
+# Garbage bags
+# Takeout boxes
+# Empty pizza boxes
+# Crushed drink cans
+# Empty drink cans
+# Empty bottles
+# Empty coffee cups
+# Scrunched up paper/ napkins
 
 ## Environment Assets
 * houses
