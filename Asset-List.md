@@ -8,7 +8,7 @@ Other animals include:
 * Red Panda
 * Fox
 * Rats
-# Birds
+* Birds
 
 ## Food
 * Burger
