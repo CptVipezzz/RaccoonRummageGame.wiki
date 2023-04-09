@@ -29,7 +29,6 @@ Other animals include:
 * Garbage bags
 * Takeout boxes
 * Empty pizza boxes
-* Crushed drink cans
 * Empty drink cans
 * Empty bottles
 * Empty coffee cups
