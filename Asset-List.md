@@ -19,7 +19,6 @@ Other animals include:
 * Banana
 * Pear
 * Apple
-* Chicken bones
 * Fish bones
 * Apple core
 * Banana peel
