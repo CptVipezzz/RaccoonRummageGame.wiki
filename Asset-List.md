@@ -67,4 +67,17 @@ Character animations:
 * "You got caught" Screen
 * "Good job!" Screen
 
+## Specific UI for mini games
+### Rummage!
+* 'Health' bar that is increased by collecting food, and decreased by collected rubbish
+
+### Escape!
+* Bar that appears when in well-lit areas
+* 'Health' bar from Rummage! minigame, that will slowly decrease for the duration of the chase
+* Decreasing timer that appears when being chased
+
+### Hide!
+* Clock to show how much nighttime/ daylight is left
+
+(some UI will always be on the screen, this is just clarifying what will be necessary for each minigame)
 
