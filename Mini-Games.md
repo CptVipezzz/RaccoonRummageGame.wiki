@@ -17,3 +17,13 @@
 * While player enters game during the night, eventually the sun will rise - causing another stealth mechanic to be implemented
 * As the pools of light increase and shadows fade, the player will need to find bushes, trees, and other hidey-holes to evade hostile npcs
 * (UI will be displayed on screen to show how much time of day/ night is left - day cycles will be shorter to allow for safer exploration, maybe they could increase in higher levels?)
+
+#Rummage! Mini game ideas:
+
+Brianna:
+A "sorting" game where you sort out wrappers/tin cans and actual food (You obvs want the actual food)
+![image](https://user-images.githubusercontent.com/127725426/231442358-7d912107-f74b-4395-b1fd-6df4a3af20c0.png)
+
+A stacking game, where you stack your trash wihtout it falling (Has a bar where it can get too heavy - fit in a time limit)
+![image](https://user-images.githubusercontent.com/127725426/231442819-a3812a7e-af5e-41ca-be3d-4c3e4cc07c34.png)
+
