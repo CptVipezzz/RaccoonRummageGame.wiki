@@ -9,7 +9,7 @@
 ## 3D Models
 
 * Export Maya file as **.FBX** when ready for implementation into unity scene
-* Scale in Maya is in Centimeters whereas in Unity its in Meters, keep that in mind when scaling your models.
+* Scale in Maya is in Centimeters whereas in Unity its in Meters, keep that in mind when scaling your models (1 - 100 scale).
 
 ## UI 
 
