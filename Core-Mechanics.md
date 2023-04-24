@@ -4,7 +4,7 @@
 * Open world exploration, pick ups are hidden throughout the level in the form of food items and bins.
 * Timer, a time limit is imposed on the player in which they need to collect a certain number of pick-ups and reach an exit.
 
-# Stealth: 
+## Stealth: 
 
 * Gameplay takes place during the night, as raccoons are nocturnal. The stealth will relate to a meter which is drained when the player is within a detection area.
 * Street lights will be illuminating the street the illuminated area under them will be a detection area but will drain slowly.
