@@ -18,7 +18,7 @@
 * As the pools of light increase and shadows fade, the player will need to find bushes, trees, and other hidey-holes to evade hostile npcs
 * (UI will be displayed on screen to show how much time of day/ night is left - day cycles will be shorter to allow for safer exploration, maybe they could increase in higher levels?)
 
-# Rummage! Mini game ideas:
+# Rummage! Mini game ideas (Stretch goal):
 
 Brianna:
 A "sorting" game where you sort out wrappers/tin cans and actual food (You obvs want the actual food)
