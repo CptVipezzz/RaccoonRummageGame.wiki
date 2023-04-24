@@ -5,11 +5,17 @@
 ## Scaling
 * Scaling will be changed according to other objects in Unity 
 * The 3D models are made in Maya first, transferred to Unity where scaling is adjusted
-## Overall Style
+## Overall Style Guide
 * Low Poly and "simple"
 * Minimalistic, with straightforward colours and geometry
 * Simple, block colour with Lambert shaders added to 3D models to create a minimalistic style. 
 ![image](https://user-images.githubusercontent.com/127725426/229990592-a46e5d41-c52f-4027-b557-e17af1db1dcb.png)
+
+### SneepSnorp3D Models
+
+![image](https://user-images.githubusercontent.com/127725251/233914163-9b12ac06-7064-45cc-9fca-ae6190ecc040.png)
+![image](https://user-images.githubusercontent.com/127725251/233914312-621f0d9c-486a-44c6-81aa-205cb1100f4c.png)
+
 ## Colour Palette
 Here are a series of colour palettes depending on the time of day and characters. 
 
