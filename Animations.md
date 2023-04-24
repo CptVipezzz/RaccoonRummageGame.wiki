@@ -6,7 +6,7 @@
 -Because of the relatively simple model, it is important that rigging is done to accommodate this by adjusting the influence of the skeletons joints to only move the correct parts of the mesh.
 -This simple style also means that the arms and legs are best done with simple IK controllers.
 ## Animations
-###Raccoon:
+Raccoon:
 -Idle Animation: Raccoon stand in a slightly on guard stance and breaths, with a slight sway of the arms and the chest.
 -Idle Variation: Raccoon takes a small step forward and looks left to right, then steps back into regular idle.
 -Running Animation: Raccoon preforms a slightly cartoonish run with its short legs, its arms should swing a fair amount and its body should bounce, tail should bounce in parallel to the body/hips and hands should curl into a clenched fist.
