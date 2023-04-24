@@ -12,8 +12,8 @@
 * Pets, pets will have a highlighted area around them in which the meter will drain at a moderate rate. 
 * Rubbish, general rubbish on the ground that would make some noise if hit will be a one time decrease to the meter if hit.
 
-# Pick ups:
+## Pick ups:
 
-# Timer: 
+## Timer: 
 
-# Mini games (a stretch goal):
+## Mini games (a stretch goal):
