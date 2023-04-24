@@ -16,7 +16,7 @@ The food again, follows the low-poly style, with basic lambert materials attache
 ![image](https://user-images.githubusercontent.com/127725426/233920971-440aee0b-4b83-4bd7-9ff0-77973ae2761f.png)
 ![image](https://user-images.githubusercontent.com/127725426/233921009-3b2ca088-d1ed-455b-8a53-f9399d67d9bb.png)
 ![image](https://user-images.githubusercontent.com/127725426/233921045-6e3df780-6ab6-43de-aef1-9061462c02f6.png)
-![image](https://user-images.githubusercontent.com/127725426/233921078-01313fde-14f2-4606-90d7-50d3c1e4a4dc.png)
+
 
 
 
