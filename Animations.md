@@ -6,6 +6,7 @@
 * Because of the relatively simple model, it is important that rigging is done to accommodate this by adjusting the influence of the skeletons joints to only move the correct parts of the mesh.
 * This simple style also means that the arms and legs are best done with simple IK controllers.
 ## Animations
+Target framerate for Game and animation is 60 FPS
 ### Raccoon:
 * Idle Animation: Raccoon stand in a slightly on guard stance and breaths, with a slight sway of the arms and the chest.
 * Idle Variation: Raccoon takes a small step forward and looks left to right, then steps back into regular idle.
