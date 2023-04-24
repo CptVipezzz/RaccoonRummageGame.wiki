@@ -1,5 +1,6 @@
 # Buildings/ Houses
 The buildings are compromised of houses (of different layouts, and some being copy pasted with different colours), as well as buildings you'd see in a city (such as office buildings, bakeries, grocery stores etc.). These are scaled up when put into Unity, (from centimetres to metres). The style of these buildings are kept consistent with the rest of the assets and the raccoon character (low poly). These buildings are not interactable (the player cannot go inside these buildings), they are more for visual aesthetic and to build a "city" feeling for the game at this point in time. Below are examples of the assets currently made in the game, all with a basic lambert block colour. The models consist of separate parts (windows/doors) moved against the basic building block (the cubes/rectangles). 
+
 ![image](https://user-images.githubusercontent.com/127725426/233920015-01deced8-02b1-4d27-ad87-be3f0a3ee0f0.png)
 ![image](https://user-images.githubusercontent.com/127725426/233920090-badaaa4e-f19f-430a-abd4-cfc80da29f83.png)
 ![image](https://user-images.githubusercontent.com/127725426/233920133-ae063ea8-0603-4575-98fa-0c381e9178b2.png)
