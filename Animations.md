@@ -14,7 +14,7 @@
 -Raccoon Rummaging: Raccoon Digs through the garbage while searching, tail and hips should move a lot to represent a "happy butt wiggle."
 -Raccoon Sitting: The Raccoon Drops onto their butt, curves their tail to their side and sits down with their arms resting on top of their legs.
 -Raccoon Sleeping: The Raccoon lowers themselves to the ground and curls up into their tail and their chest Inflated and deflates to mimic breathing.
-###Other Characters:
+### Other Characters:
 Other animal NPCs should all have at least 2 idle animations:
 1. A normal idle for when they are just existing and not being interacted with.
 2. a variant idles when the Main character interacts with them.
