@@ -47,6 +47,7 @@ Other animals include:
 
 ## Animation list
 Character animations:
+* Raccoon Idle
 * Raccoon running
 * Raccoon rummaging
 * Raccoon sitting
