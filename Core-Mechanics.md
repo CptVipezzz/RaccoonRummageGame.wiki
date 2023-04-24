@@ -1,22 +1,19 @@
-# How to Play
-* WASD controls
-* Mouse click to interact with objects
+# Core Mechanics
 
-# Mini Games
-* Rummage!
-* Escape!
-* name
+* Stealth, avoid the obsticals which drain the 'stealth meter' fully depleating this meter will result on a gameover.
+* Open world exploration, pick ups are hidden throughout the level in the form of food items and bins.
+* Timer, a time limit is imposed on the player in which they need to collect a certain number of pick-ups and reach an exit.
 
-# Stealth Mode
-* Gameplay takes place during the night, as raccoons are nocturnal
-* Therefore, street lights will be illuminating the street
-* The player must avoid these pools of light if they don't want to be chased
+# Stealth: 
 
-* WASD controls
-* Object pick up: Trash, food, 
-* Mini games: 3 minigames - (fill in later)
-* Stealth Mode: 
-* Chase Mode:
-* Timer: At 0, times up and game ends (end screen displayed)
-* Menu's: Main Menu, End Screen/Score board, "You got caught" Screen
+* Gameplay takes place during the night, as raccoons are nocturnal. The stealth will relate to a meter which is drained when the player is within a detection area.
+* Street lights will be illuminating the street the illuminated area under them will be a detection area but will drain slowly.
+* Patrols, there will be people patroling in certain areas with an illuminated vision cone this will have the fastest drain on the stealth meter.
+* Pets, pets will have a highlighted area around them in which the meter will drain at a moderate rate. 
+* Rubbish, general rubbish on the ground that would make some noise if hit will be a one time decrease to the meter if hit.
 
+# Pick ups:
+
+# Timer: 
+
+# Mini games (a stretch goal):
