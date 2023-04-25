@@ -14,6 +14,20 @@
 
 ## Pick ups:
 
+* High tier pick ups give 5 points, these include items such as the Burger or Pizza pickups.
+* Mid tier pick ups give 3 points, these include items such as the Pear or Apple pickups.
+* Low tier pick ups give 1 point, these include items such as the Apple core or Pizza box.
+* The player must aqumulate enough points via these pickups and then escape the level to win.
+* More items then neccecery can be picked up increseing the players score.
+* Pickups are hidden throughout the level. 
+
 ## Timer: 
 
+* This is the time the player has to explore the level before the 'Sun' comes up.
+* Timer will vary between level based on dificulty.
+
 ## Mini games (a stretch goal):
+
+* Small and quick Wario ware esc mini games 
+* Appear when the player interacts with a bin 
+* Performance in said mini games will affect how many points are recived by the player.
