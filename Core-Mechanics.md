@@ -4,6 +4,12 @@
 * Open world exploration, pick ups are hidden throughout the level in the form of food items and bins.
 * Timer, a time limit is imposed on the player in which they need to collect a certain number of pick-ups and reach an exit.
 
+### Controls:
+
+* W,A,S,D and the arrow keys are used to move the character.
+* The mouse is used to control the camera.
+* The E key is used to interact with objects such as the bins.
+
 ## Stealth: 
 
 * Gameplay takes place during the night, as raccoons are nocturnal. The stealth will relate to a meter which is drained when the player is within a detection area.
