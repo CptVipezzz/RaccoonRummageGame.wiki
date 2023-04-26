@@ -24,6 +24,7 @@ This is the script resonsable for controling the player and the cameras movment.
 Below is the scripts found on the ThirdPersonPlayer in the inspector with its relevent fields filled in. many of the fields will be prefilled when adding it to the scene from the prefabs folder 
  
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
+
 This is the script wich controls the player and camera movment.
 
 * The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
@@ -32,6 +33,7 @@ This is the script wich controls the player and camera movment.
 * _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).
  
 ![InteractorScript](https://user-images.githubusercontent.com/127725281/234534311-029a0d74-8b43-4c9f-9f16-2772d500c480.png)
+
 This is the script used for interacting with interactable objects.
 
 * The _Interaction Point_ field requires the InteractionPoint object found in the hierarchy and works as discribed above, this object dictates the center of the Interaction Point Radius. Changing the position of the InteractionPoint object changes this position (should be filled by default).
@@ -41,6 +43,7 @@ This is the script used for interacting with interactable objects.
 * The _Interaction Prompt_UI_ requires the Canvas object found as a child of the ThirdPersonPlayer prefab within the hierarchy, it is used to display the interacction prompt UI (this should be filled by default).
  
 ![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
+
 This is the script for picking up the items in game.
 
 
