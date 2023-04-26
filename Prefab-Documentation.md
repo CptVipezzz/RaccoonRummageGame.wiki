@@ -25,7 +25,7 @@ Below is the scripts found on the ThirdPersonPlayer in the inspector with its re
  
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
 
-This is the script wich controls the player and camera movment.
+### Above is the script wich controls the player and camera movment.
 
 * The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
 * The _Cam_ field needs to have a camera from the scene to be added to it, the Main Camera object thats default in all scenes will be fine in this case (this field will be empty by default).
@@ -34,7 +34,7 @@ This is the script wich controls the player and camera movment.
  
 ![InteractorScript](https://user-images.githubusercontent.com/127725281/234534311-029a0d74-8b43-4c9f-9f16-2772d500c480.png)
 
-This is the script used for interacting with interactable objects.
+### Above is the script used for interacting with interactable objects.
 
 * The _Interaction Point_ field requires the InteractionPoint object found in the hierarchy and works as discribed above, this object dictates the center of the Interaction Point Radius. Changing the position of the InteractionPoint object changes this position (should be filled by default).
 * _Interaction Point Radius_ is the radius within which in interactable object can be interacted with this radius is show in the scene as a red wire sphere eminating from the point specified by the _InteractionPoint_ object (default for this is 0.75).
@@ -44,7 +44,7 @@ This is the script used for interacting with interactable objects.
  
 ![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
 
-This is the script for picking up the items in game.
+### Above is the script for picking up the items in game.
 
 
 
