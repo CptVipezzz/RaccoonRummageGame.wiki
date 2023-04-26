@@ -10,7 +10,7 @@ The player charecter prefab is [_ThirdPersonPlayer_] prefab found in the project
 * Lastly is the ThirdPersonCamera object, this is the object onto which all the camera settings are applyed and affected and is **not** a camera unto itself.
 
 ## ThirdPersonPlayer Object
-this object has three scripts which have fields that need to be filled once added too a scene in order to function and should be filled out as show in the image below.
+This object has three scripts which have fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
      
 ![PlayerCharacterInspector](https://user-images.githubusercontent.com/127725281/234527040-95e20fe3-e707-4586-ab20-a0753af90d78.png)
 
@@ -50,7 +50,7 @@ Below is the scripts found on the ThirdPersonPlayer in the inspector with its re
 * The _Level Max_ field is for the required number of Pickups requred to win [this is temp and subject to change] (is 1 by default).
 
 ## Canvas Object
-
+This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
 
 
 
