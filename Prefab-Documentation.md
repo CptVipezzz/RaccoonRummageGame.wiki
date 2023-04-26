@@ -46,7 +46,8 @@ Below is the scripts found on the ThirdPersonPlayer in the inspector with its re
 
 ![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
 
-
+* The _UI Controller_ field needs the GameUICanvas from the game scene, the GameUICanvas is a seperate prefab and needs to be added to the scene before adding to the scrpit field (this will be **EMPTY** by default).
+* The _Level Max_ field is for the required number of Pickups requred to win [this is temp and subject to change] (is 1 by default).
 
 
 
