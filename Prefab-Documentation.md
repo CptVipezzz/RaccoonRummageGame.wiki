@@ -1,4 +1,4 @@
-# The Player character
+# The Player Character
 
 The player charecter prefab is [_ThirdPersonPlayer_] prefab found in the project. it contains four 'child' game objects and is describe from top to bottom.
  
