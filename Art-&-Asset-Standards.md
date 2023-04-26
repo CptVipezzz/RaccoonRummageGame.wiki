@@ -36,4 +36,9 @@ Other colours included for the rest of the assets consist of bright vibrant colo
 # Map (First level)
 The first level consists of a suburban town, compromised of shops, houses, office buildings, traffic lights, street signs, alleyways, and garbage cans where most of the rubbish is left. Below is the map for the first level. Potentially for the future, this level will be more explorable with a forest surrounding the suburban area, to which the main character can explore as well. 
 ![image](https://user-images.githubusercontent.com/127725426/234545336-ab943413-eefa-4e93-9443-de6ece4e3e5e.png)
+Below are images of the map with some 3D models in game 
+![image](https://user-images.githubusercontent.com/127725426/234563071-01e56d5c-9520-46b1-9364-8c2371515fcd.png)
+![image](https://user-images.githubusercontent.com/127725426/234563093-a0e9bc8d-b94b-48db-a096-f83917027ef9.png)
+
+
 
