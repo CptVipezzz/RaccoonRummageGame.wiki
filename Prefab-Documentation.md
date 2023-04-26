@@ -25,7 +25,7 @@ Below is the ThirdPersonControl script in the inspector with its relevent fields
  
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
 
-* The controller field needs the _character controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
+* The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
 * The _Cam_ field needs to have a camera from the scene to be added to it, the Main Camera object thats default in all scenes will be fine in this case (this field will be empty by default).
 * The _Speed_ field dicates the speed at which the player moves (default for this is six).
 * _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).  
