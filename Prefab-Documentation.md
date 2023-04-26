@@ -9,7 +9,7 @@ The player charecter prefab is [_ThirdPersonPlayer_] prefab found in the project
 * Thirdly is the canvas, this is seperate from the UI canvas as it displays the interact prompt.
 * Lastly is the ThirdPersonCamera object, this is the object onto which all the camera settings are applyed and affected and is **not** a camera unto itself.
 
-### the ThirdPersonPlayer Object
+## the ThirdPersonPlayer Object
 this object has three scripts which have fields that need to be filled once added too a scene in order to function and should be filled out as show in the image below.
      
 ![PlayerCharacterInspector](https://user-images.githubusercontent.com/127725281/234527040-95e20fe3-e707-4586-ab20-a0753af90d78.png)
@@ -17,7 +17,7 @@ this object has three scripts which have fields that need to be filled once adde
 Fields such as _UI Controller_ require you to drag the relevent object from the scene, in this example it would be the GameUICanvas object.
 if no such object exist in the scene add it from the prefabs folder.
 
-## Third Person Control Script
+### Third Person Control Script
 
 This is the script resonsable for controling the player and the cameras movment.
 
