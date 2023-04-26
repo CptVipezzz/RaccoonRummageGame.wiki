@@ -21,11 +21,27 @@ if no such object exist in the scene add it from the prefabs folder.
 
 This is the script resonsable for controling the player and the cameras movment.
 
-Below is the ThirdPersonControl script in the inspector with its relevent fields filled in. many of the fields will be prefilled when adding it to the scene from the prefabs folder 
+Below is the scripts found on the ThirdPersonPlayer in the inspector with its relevent fields filled in. many of the fields will be prefilled when adding it to the scene from the prefabs folder 
  
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
+This is the script wich controls the player and camera movment.
 
 * The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
 * The _Cam_ field needs to have a camera from the scene to be added to it, the Main Camera object thats default in all scenes will be fine in this case (this field will be empty by default).
 * The _Speed_ field dicates the speed at which the player moves (default for this is six).
-* _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).  
+* _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).
+ 
+![InteractorScript](https://user-images.githubusercontent.com/127725281/234534311-029a0d74-8b43-4c9f-9f16-2772d500c480.png)
+This is the script used for interacting with interactable objects.
+
+* The _Interaction Point_ field requires the InteractionPoint object found in the hierarchy and works as discribed above, this object dictates the center of the Interaction Point Radius. Changing the position of the InteractionPoint object changes this position (should be filled by default).
+* _Interaction Point Radius_ is the radius within which in interactable object can be interacted with this radius is show in the scene as a red wire sphere eminating from the point specified by the _InteractionPoint_ object (default for this is 0.75).
+* _Interactable Mask_ is a drop down menu which lsts all of the layer masks and is used to diferencate an interactable object with any other (this filed should read Interactable by default).
+* The _Num Found_ field is used for debugging and will display the number a interactable objects currently within the Interaction Point Radius (will be 0 unless an interactable object is within the radius).
+* The _Interaction Prompt_UI_ requires the Canvas object found as a child of the ThirdPersonPlayer prefab within the hierarchy, it is used to display the interacction prompt UI (this should be filled by default).
+ 
+![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
+This is the script for picking up the items in game.
+
+
+
