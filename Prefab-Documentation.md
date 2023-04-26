@@ -23,7 +23,7 @@ This is the script resonsable for controling the player and the cameras movment.
 
 Below is the scripts found on the ThirdPersonPlayer in the inspector with its relevent fields filled in. many of the fields will be prefilled when adding it to the scene from the prefabs folder 
 
-### the script wich controls the player and camera movment
+### the script that controls the player and camera movment
 
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
 
@@ -42,7 +42,7 @@ Below is the scripts found on the ThirdPersonPlayer in the inspector with its re
 * The _Num Found_ field is used for debugging and will display the number a interactable objects currently within the Interaction Point Radius (will be 0 unless an interactable object is within the radius).
 * The _Interaction Prompt_UI_ requires the Canvas object found as a child of the ThirdPersonPlayer prefab within the hierarchy, it is used to display the interacction prompt UI (this should be filled by default).
 
-### Above is the script for picking up the items in game.
+### the script for picking up the items in game.
 
 ![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
 
