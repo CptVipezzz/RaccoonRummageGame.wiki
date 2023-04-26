@@ -17,11 +17,7 @@ This object has three scripts which have fields that need to be filled once adde
 Fields such as _UI Controller_ require you to drag the relevent object from the scene, in this example it would be the GameUICanvas object.
 if no such object exist in the scene add it from the prefabs folder.
 
-### Third Person Control Script
-
-This is the script resonsable for controling the player and the cameras movment.
-
-Below is the scripts found on the ThirdPersonPlayer in the inspector with its relevent fields filled in. many of the fields will be prefilled when adding it to the scene from the prefabs folder 
+### ThirdPersonPlayerScripts 
 
 ### the script that controls the player and camera movment
 
@@ -52,6 +48,17 @@ Below is the scripts found on the ThirdPersonPlayer in the inspector with its re
 ## Canvas Object
 This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
 
+![CanvasInspector](https://user-images.githubusercontent.com/127725281/234548509-5081559c-73bd-4cec-aaf7-816ed0d9fc6d.png)
 
+### Canvas Scripts
 
+### The script for controling the interaction prompt UI
+
+![InteractionPropt_UIScript](https://user-images.githubusercontent.com/127725281/234549892-29348a3b-84c6-49a7-b54b-651e4f878ae2.png)
+
+* The _Ui Panel_ field requires the Image object found as a child of canvas in the hierarchy (this should be filled by default).
+* The _Prompt Text_ field requires the Text(TMP) object that is a child of the previously metioned Image object within the hierarchy (this should be filled by default).
+* The _Is Displayed_ box is for debugging only and indicates if the Prompt UI is displaying or not (will fill if the prompt is displayed).
+
+ 
 
