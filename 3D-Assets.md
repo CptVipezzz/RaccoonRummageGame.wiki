@@ -1,3 +1,11 @@
+# Player Character: The Raccoon
+The player character takes the form of a low-poly styled Raccoon, The model is slightly  
+anthropomorphized with simple mitten hands, simple boot-style feet and a bipedal stance/posture, this is also reflected in the rigging and animations which are focused on adding a human feel to the overall design. The simple style of the head means there is no face to emote, the tail will be used in its place in order to help better convey a particular emotion.
+
+![RaccoonFront](https://user-images.githubusercontent.com/126376028/235001408-003bf261-3aed-44bc-8faa-3209d64badd9.png)
+![RaccoonAngle](https://user-images.githubusercontent.com/126376028/235001428-11b35cf3-9b1a-4937-a0cc-be0310a70d74.png)
+![RaccoonBack](https://user-images.githubusercontent.com/126376028/235001459-aaf7dc4e-d8ed-4924-87f9-b93874f61a5d.png)
+
 # Buildings/ Houses
 The buildings are compromised of houses (of different layouts, and some being copy pasted with different colours), as well as buildings you'd see in a city (such as office buildings, bakeries, grocery stores etc.). These are scaled up when put into Unity, (from centimetres to metres). The style of these buildings are kept consistent with the rest of the assets and the raccoon character (low poly). These buildings are not interactable (the player cannot go inside these buildings), they are more for visual aesthetic and to build a "city" feeling for the game at this point in time. Below are examples of the assets currently made in the game, all with a basic lambert block colour. The models consist of separate parts (windows/doors) moved against the basic building block (the cubes/rectangles). 
 
