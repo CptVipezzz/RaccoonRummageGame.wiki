@@ -21,7 +21,6 @@ The main character:
 * Apple
 * Fish bones
 * Apple core
-* Banana peel
 
 ## Other Interactable Props
 * Small household garbage bins
@@ -35,11 +34,11 @@ The main character:
 * Scrunched up paper/ napkins
 
 ## Environment Assets
-* houses
+* Houses
 * Cars
 * trees
 * Tree branches
-* rocks/pebbles
+* Rocks/pebbles
 * Roads
 * Lamp posts
 * Traffic Lights
@@ -48,10 +47,10 @@ The main character:
 ## Animation list
 Character animations:
 * Raccoon Idle
-* Raccoon running
-* Raccoon rummaging
-* Raccoon sitting
-* Raccoon sleeping
+* Raccoon Running
+* Raccoon Rummaging
+* Raccoon Sitting
+* Raccoon Sleeping
 
 ## Interface art list
 * Timer
