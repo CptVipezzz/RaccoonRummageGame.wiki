@@ -15,10 +15,6 @@
 
 * To be filled out
 
-## Audio 
-
-* To be filled out
-
 ## Textures/ Materials
 
-*To be filled out
+* Materials included in the Maya .fbx files.
