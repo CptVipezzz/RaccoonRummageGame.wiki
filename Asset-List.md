@@ -2,7 +2,7 @@
 ## Character assets
 The main character:
 * Raccoon
-Other animals include:
+### Other animals include:
 * Dog
 * Cat
 * Red Panda
