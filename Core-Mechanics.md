@@ -1,6 +1,6 @@
 # Core Mechanics
 
-* Stealth, avoid the obsticals which drain the 'stealth meter' fully depleating this meter will result on a gameover.
+* Stealth, avoid the obstacles which drain the 'stealth meter' - fully depleting this meter will result in a gameover.
 * Open world exploration, pick ups are hidden throughout the level in the form of food items and bins.
 * Timer, a time limit is imposed on the player in which they need to collect a certain number of pick-ups and reach an exit.
 
