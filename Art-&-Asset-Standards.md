@@ -18,14 +18,15 @@
 Here are a series of colour palettes depending on the time of day and characters. 
 
 The day time colour palette is not restricted to only these colours, but primarily they will be soft nature-based colours, consisting heavily of different shades of greens, browns, orange and blues. Almost pastel-like.
-![image](https://user-images.githubusercontent.com/127725426/229991225-1e3d4e9a-daf9-4356-98b5-f2774f30fe94.png)
+![image](https://user-images.githubusercontent.com/127725251/236214111-e66e41fd-d53a-4554-bd3d-9fe0ee771f67.png)
+![image](https://user-images.githubusercontent.com/127725251/236214216-035b0bbc-9c12-4c79-9465-867c29c75e2e.png)
 
 The night time colour palette consists of a mixture of blue, green, and purple hues. Again, these colours are not limited, as long as you choose hues similar to these colours to stick with the style guide.
 
 The colour palette for the raccoon character consists of browns and greys to resemble the animal's fur coat, which is easily seen during the day but difficult to see at night (the intention). Unlike the other colour palettes, these are set and cannot be changed. 
 
-![image](https://user-images.githubusercontent.com/127725426/229996122-8531945b-0762-430a-ba88-b0d0add899d7.png)
-![image](https://user-images.githubusercontent.com/127725426/229991393-40f97026-cf83-49cb-ba70-7a808b6af56e.png)
+![image](https://user-images.githubusercontent.com/127725251/236213881-a13ab0f3-8fa8-46ed-b7a0-aec90a84dcfe.png)
+![image](https://user-images.githubusercontent.com/127725251/236213934-53dcad25-cdda-4a53-813c-2dd7891463e7.png)
 
 Other colours included for the rest of the assets consist of bright vibrant colours for buildings, food assets, and environmental assets. 
 ![image](https://user-images.githubusercontent.com/127725251/236213554-1046f04a-91ab-47df-b2ee-1cf754bc88e3.png)
