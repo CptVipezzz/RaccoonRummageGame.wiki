@@ -37,6 +37,10 @@ Other colours included for the rest of the assets consist of bright vibrant colo
 Text elements will use a very simple sans serif font, with major titles/ UI having an outlined style to increase clarity and help the text stand out against the dark colours. 
 The main aim for UI and 2D Art is to be readable and simple, so as to fit the style and not distract from the characters and environment. In a way, it should blend in to the game but still be accessible for when players need it.
 
+## Technical
+* Resolution of menu screens should be the usual computer sized resolution of 1920 x 1080 pixels
+* Images of 3D models can be used as reference/ implemented into the game screens where necessary, and cleaned up afterwards
+
 # Level Design
 ## Map (First level)
 The first level consists of a suburban town, compromised of shops, houses, office buildings, traffic lights, street signs, alleyways, and garbage cans where most of the rubbish is left. Below is the map for the first level. Potentially for the future, this level will be more explorable with a forest surrounding the suburban area, to which the main character can explore as well. 
