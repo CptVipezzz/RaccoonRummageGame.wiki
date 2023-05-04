@@ -13,8 +13,7 @@
 
 ### SneepSnorp3D Models
 
-![image](https://user-images.githubusercontent.com/127725251/233914163-9b12ac06-7064-45cc-9fca-ae6190ecc040.png)
-![image](https://user-images.githubusercontent.com/127725251/233914312-621f0d9c-486a-44c6-81aa-205cb1100f4c.png)
+![image](https://user-images.githubusercontent.com/127725251/236173297-048e6e37-335a-48ee-b592-1d0463efef41.png)
 
 ## Colour Palette
 Here are a series of colour palettes depending on the time of day and characters. 
