@@ -1,5 +1,4 @@
-# 3D Models
-## Model style guide
+# 3D Models Style Guide
 ## Technical
 * Polygon count: 200 - 2,000 poly count to keep the guidelines of the low-poly style
 ## Scaling
@@ -11,7 +10,7 @@
 * Simple, block colour with Lambert shaders added to 3D models to create a minimalistic style. 
 ![image](https://user-images.githubusercontent.com/127725426/229990592-a46e5d41-c52f-4027-b557-e17af1db1dcb.png)
 
-### SneepSnorp3D Models
+### Inspired by SneepSnorp3D Models:
 
 ![image](https://user-images.githubusercontent.com/127725251/236173297-048e6e37-335a-48ee-b592-1d0463efef41.png)
 
@@ -23,13 +22,19 @@ The day time colour palette is not restricted to only these colours, but primari
 
 The night time colour palette consists of a mixture of blue, green, and purple hues. Again, these colours are not limited, as long as you choose hues similar to these colours to stick with the style guide.
 
-![image](https://user-images.githubusercontent.com/127725426/229996122-8531945b-0762-430a-ba88-b0d0add899d7.png)
+The colour palette for the raccoon character consists of browns and greys to resemble the animal's fur coat, which is easily seen during the day but difficult to see at night (the intention). Unlike the other colour palettes, these are set and cannot be changed. 
 
-This is the colour palette for the raccoon character. Unlike the other colour palettes, these are set and cannot be changed. The colours resemble a raccoons fur coat, and is easily seen through day but harder to see at night (which is the intention).
+![image](https://user-images.githubusercontent.com/127725426/229996122-8531945b-0762-430a-ba88-b0d0add899d7.png)
 ![image](https://user-images.githubusercontent.com/127725426/229991393-40f97026-cf83-49cb-ba70-7a808b6af56e.png)
 
 Other colours included for the rest of the assets consist of bright vibrant colours for buildings, food assets, and environmental assets. 
+![image](https://user-images.githubusercontent.com/127725251/236213554-1046f04a-91ab-47df-b2ee-1cf754bc88e3.png)
+![image](https://user-images.githubusercontent.com/127725251/236213588-97f2723f-4b84-4731-90be-58d143a88a62.png)
+
 # 2D Art
+2D art will consist of menu screens and UI elements like the score, timer, and stealth meter. It will closely follow the night time colour palette of purple/ blues, and grey/ browns for the raccoon.
+Text elements will use a very simple sans serif font, with major titles/ UI having an outlined style to increase clarity and help the text stand out against the dark colours. 
+The main aim for UI and 2D Art is to be readable and simple, so as to fit the style and not distract from the characters and environment. In a way, it should blend in to the game but still be accessible for when players need it.
 
 # Level Design
 ## Map (First level)
