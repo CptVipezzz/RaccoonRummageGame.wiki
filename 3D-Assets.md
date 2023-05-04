@@ -26,6 +26,7 @@ The suburban assets consist of things such as lamp posts, traffic lights, cars, 
 The player will be able to find fruits and other (less healthy) snacks when rummaging through bins on the street, however they will be sorting through mountains of rubbish including cans, old takeout boxes, and papers within a time limit. Some of the rubbish items will also cause the player to lose a chunk of their time if accidentally knocking into it. 
 The food again, follows the low-poly style, with basic lambert materials attached to the models with basic block colours. Food assets include food, and trash (such as cans, fruit, bones etc.). The food assets are scaled smaller compared to the buildings and suburban assets, but are still upscaled slightly from Maya to Unity. Below are examples of some food and rubbish assets:
 ![image](https://user-images.githubusercontent.com/127725251/236174932-6f3bda2e-e727-417e-8682-c6716c59fe39.png)
+![image](https://user-images.githubusercontent.com/127725251/236176161-7208de63-e42c-46d4-9cd2-5cbd0188e9ab.png)
 
 
 
