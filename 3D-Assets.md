@@ -34,6 +34,14 @@ The food again, follows the low-poly style, with basic lambert materials attache
 ![image](https://user-images.githubusercontent.com/127725251/233920448-8ea7596f-6048-4f1b-acc8-610b4c5a5388.png)
 ![image](https://user-images.githubusercontent.com/127725251/233920471-682818bc-c380-47b6-a702-894e3720c83a.png)
 ![image](https://user-images.githubusercontent.com/127725251/233920508-9e4f9dec-71ee-447e-9418-615e74ec1cb3.png)
+![image](https://user-images.githubusercontent.com/127725251/236162391-a60cf866-c8aa-454e-9d85-2481ae527a7c.png)
+![image](https://user-images.githubusercontent.com/127725251/236162418-ee091b36-be22-4d51-b5cf-3db276dd4c5c.png)
+![image](https://user-images.githubusercontent.com/127725251/236162442-aa06d59f-72a1-4f48-bedf-037344b35089.png)
+![image](https://user-images.githubusercontent.com/127725251/236162463-d2926397-91ae-4e7c-97d7-bb170a10f5cc.png)
+![image](https://user-images.githubusercontent.com/127725251/236162493-bfe8071d-6f4c-410b-bbe9-8f52a64506f7.png)
+![image](https://user-images.githubusercontent.com/127725251/236162500-c0a6c5e4-43d3-448a-b893-5c9815b020cd.png)
+![image](https://user-images.githubusercontent.com/127725251/236162509-2d1c6863-296e-48f8-a1ca-6c82a4348412.png)
+
 
 # Animal and People assets
 For now, the animal and people assets are spheres and cubes in game. The stretch goal is to have actual 3d models of animals and people, that have been rigged and have simple walking animations. For now, they have a simple path that goes back and forth from one point to another. 
