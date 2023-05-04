@@ -25,22 +25,8 @@ The suburban assets consist of things such as lamp posts, traffic lights, cars, 
 # Food and Rubbish
 The player will be able to find fruits and other (less healthy) snacks when rummaging through bins on the street, however they will be sorting through mountains of rubbish including cans, old takeout boxes, and papers within a time limit. Some of the rubbish items will also cause the player to lose a chunk of their time if accidentally knocking into it. 
 The food again, follows the low-poly style, with basic lambert materials attached to the models with basic block colours. Food assets include food, and trash (such as cans, fruit, bones etc.). The food assets are scaled smaller compared to the buildings and suburban assets, but are still upscaled slightly from Maya to Unity. Below are examples of some food and rubbish assets:
-![image](https://user-images.githubusercontent.com/127725251/233920236-d547cc2d-1a64-4515-a2f1-0ee0a6cb44ac.png)
-![image](https://user-images.githubusercontent.com/127725251/233920267-d037cca1-4b18-4276-a654-68a8e3d25100.png)
-![image](https://user-images.githubusercontent.com/127725251/233920286-c78dfc09-69f3-4f0b-9e08-e70fbf695ca2.png)
-![image](https://user-images.githubusercontent.com/127725251/233920347-42bf5780-474f-4676-9a0d-3be8f2e6dc50.png)
-![image](https://user-images.githubusercontent.com/127725251/233920412-2650a9c3-d592-4c11-bf50-6bb07c642a64.png)
-![image](https://user-images.githubusercontent.com/127725251/233920427-6f68761e-b04f-4a34-b411-04b2377b0d6c.png)
-![image](https://user-images.githubusercontent.com/127725251/233920448-8ea7596f-6048-4f1b-acc8-610b4c5a5388.png)
-![image](https://user-images.githubusercontent.com/127725251/233920471-682818bc-c380-47b6-a702-894e3720c83a.png)
-![image](https://user-images.githubusercontent.com/127725251/233920508-9e4f9dec-71ee-447e-9418-615e74ec1cb3.png)
-![image](https://user-images.githubusercontent.com/127725251/236162391-a60cf866-c8aa-454e-9d85-2481ae527a7c.png)
-![image](https://user-images.githubusercontent.com/127725251/236162418-ee091b36-be22-4d51-b5cf-3db276dd4c5c.png)
-![image](https://user-images.githubusercontent.com/127725251/236162442-aa06d59f-72a1-4f48-bedf-037344b35089.png)
-![image](https://user-images.githubusercontent.com/127725251/236162463-d2926397-91ae-4e7c-97d7-bb170a10f5cc.png)
-![image](https://user-images.githubusercontent.com/127725251/236162493-bfe8071d-6f4c-410b-bbe9-8f52a64506f7.png)
-![image](https://user-images.githubusercontent.com/127725251/236162500-c0a6c5e4-43d3-448a-b893-5c9815b020cd.png)
-![image](https://user-images.githubusercontent.com/127725251/236162509-2d1c6863-296e-48f8-a1ca-6c82a4348412.png)
+![image](https://user-images.githubusercontent.com/127725251/236174403-899a3f3e-e9c4-4fa0-bec6-e9ab69e63cc7.png)
+
 
 
 # Animal and People assets
