@@ -1,6 +1,6 @@
 # The Player Character
 
-The player charecter prefab is [_ThirdPersonPlayer_] prefab found in the project. it contains four 'child' game objects and is describe from top to bottom.
+The player character prefab is [_ThirdPersonPlayer_] prefab found in the project. it contains four 'child' game objects and is described from top to bottom.
  
 ![PlayerCharacterHierarchy](https://user-images.githubusercontent.com/127725281/234524806-92a8b4f5-9e55-470a-872b-5845df054718.png)
 
@@ -17,6 +17,7 @@ This object has three scripts which have fields that need to be filled once adde
 
 Fields such as _UI Controller_ require you to drag the relevent object from the scene, in this example it would be the GameUICanvas object.
 if no such object exist in the scene add it from the prefabs folder.
+The Tag and Layer fields at the top left of the Inspector under the [_ThirdPersonPlayer_] objects name should both be set to Player via there respective dropdown menus.  
 
 ### ThirdPersonPlayerScripts 
 
