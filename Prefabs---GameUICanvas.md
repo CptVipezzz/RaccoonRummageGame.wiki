@@ -1,3 +1,15 @@
+# The Game UI
+
+the game UI prefab is [_GameUICanvas_] prefab found in the project. it contains four 'child' game objects each of which may have its own set of children and is described from top to bottom.
+
+![GameUICanvasHierarchy](https://user-images.githubusercontent.com/127725281/236406403-7fc9d32d-04d5-4436-83f1-c95be7fc90c6.png)
+
+* The first 'child' is the in game user interface that is displayed while the game is playing.
+* the second is the PauseMenu and is by default hidden, this game object is dispalyed when the player presses the [Escape] button.
+* Thirdly is the LossScreen and is by default hidden, this object is displayed when the player loses the game.
+* Lastly is the WinScreen and is by default hidden, this object is displayed when the player wins the game. 
+
+ 
 ## Canvas Object
 This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
 
