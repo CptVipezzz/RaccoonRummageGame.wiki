@@ -24,7 +24,7 @@ if no such object exist in the scene add it from the prefabs folder.
 ![ThirdPersonControlScript](https://user-images.githubusercontent.com/127725281/234529545-3e11389d-d21b-4cd8-9e53-aeb1a0ac0a13.png)
 
 * The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
-* The _Cam_ field needs to have a camera from the scene to be added to it, the Main Camera object thats default in all scenes will be fine in this case (this field will be empty by default).
+* The _Cam_ field needs to have a camera from the scene to be added to it, the MainCamera prefab is required in this field (this field will be empty by default).
 * The _Speed_ field dicates the speed at which the player moves (default for this is six).
 * _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).
 
@@ -43,19 +43,5 @@ if no such object exist in the scene add it from the prefabs folder.
 ![CoinCollectionScript](https://user-images.githubusercontent.com/127725281/234540935-34c96fda-aad5-4a77-b381-e85f83494956.png)
 
 * The _UI Controller_ field needs the GameUICanvas from the game scene, the GameUICanvas is a seperate prefab and needs to be added to the scene before adding to the scrpit field (this will be **EMPTY** by default).
-* The _Level Max_ field is for the required number of Pickups requred to win [this is temp and subject to change] (is 1 by default).
+* The _Level Max_ field is depreciated can be ignored, its function has been subsumed by the GameManger.
 
-## Canvas Object
-This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
-
-![CanvasInspector](https://user-images.githubusercontent.com/127725281/234548509-5081559c-73bd-4cec-aaf7-816ed0d9fc6d.png)
-
-### Canvas Scripts
-
-### The script for controling the interaction prompt UI
-
-![InteractionPropt_UIScript](https://user-images.githubusercontent.com/127725281/234549892-29348a3b-84c6-49a7-b54b-651e4f878ae2.png)
-
-* The _Ui Panel_ field requires the Image object found as a child of canvas in the hierarchy (this should be filled by default).
-* The _Prompt Text_ field requires the Text(TMP) object that is a child of the previously metioned Image object within the hierarchy (this should be filled by default).
-* The _Is Displayed_ box is for debugging only and indicates if the Prompt UI is displaying or not (will fill if the prompt is displayed).
