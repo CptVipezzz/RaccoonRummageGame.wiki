@@ -20,3 +20,4 @@ Fields such as Score Text require you to drag the relevent object from the scene
 * _Time Left_ is the time the player has to complete the level and is entered in seconds (this is 300 or 5 minuets by default)
 * _TimerOn_ is used for debugging and displays if the timer is currently active
 * _Scene Name_ is the name of the current scene that the GameUICanvas is in and **Must** be changed to reflect that (DevTestScene is the default value)
+
