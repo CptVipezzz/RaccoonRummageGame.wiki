@@ -10,7 +10,7 @@ This Object as one script with fields that need to be filled out, as shown below
 
 ![GameManagerInspector](https://user-images.githubusercontent.com/127725281/236408942-2e875166-41c5-4585-9a28-574ff2ebabca.png)
 
-# GameManagerScript
+## GameManagerScript
 
 ![GameManagerScript](https://user-images.githubusercontent.com/127725281/236409086-f63865e2-7ff0-430d-9c40-e20d2b0e422c.png)
 
