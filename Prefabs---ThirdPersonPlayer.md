@@ -18,7 +18,7 @@ This object has three scripts which have fields that need to be filled once adde
 Fields such as _UI Controller_ require you to drag the relevent object from the scene, in this example it would be the GameUICanvas object.
 if no such object exist in the scene add it from the prefabs folder.
 
-The Tag and Layer fields at the top left of the Inspector under the [_ThirdPersonPlayer_] objects name should both be set to Player via there respective dropdown menus.  
+The Tag and Layer fields at the top of the Inspector under the [_ThirdPersonPlayer_] objects name should both be set to Player via there respective dropdown menus.  
 
 ### ThirdPersonPlayerScripts 
 
