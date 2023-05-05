@@ -8,6 +8,7 @@ The player charecter prefab is [_ThirdPersonPlayer_] prefab found in the project
 * The second is the interaction point this is highlighted in the editor via a red sphere infront of the player. It is used to define the area an interactable object needs to be within in order to be interacted with.
 * Thirdly is the canvas, this is seperate from the UI canvas as it displays the interact prompt.
 * Lastly is the ThirdPersonCamera object, this is the object onto which all the camera settings are applyed and affected and is **not** a camera unto itself.
+* In addition there is PlayerLighting this is used to illuminate the player character to make them more visable to the player (this was a later addition and as such is not shown in the above image).
 
 ## ThirdPersonPlayer Object
 This object has three scripts which have fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
