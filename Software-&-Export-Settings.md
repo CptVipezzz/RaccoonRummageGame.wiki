@@ -1,6 +1,6 @@
 # Software Version List
 
-* Maya version 'Whatever is current'
+* Maya version 2023.3
 * Unity version 2021.3.11f1
 * Photoshop 'whatever is current'
 
