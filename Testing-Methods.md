@@ -5,6 +5,8 @@ For our in-class testing, we will have other students play the game for about 10
 ## Data Gathering
 We will gather any data/feedback from other students by having them fill out a Google form set up to ask about many different aspects of the game, it will ask for a numerical rating of every different aspect of the game and then ask for specific thoughts to be entered, this will give us a way to see overall how different aspects of the game are being received and how we could make changes to improve reception.
 
+*[Playtest Feedback Form](https://forms.gle/zUw179435V4VyDtx9)
+
 ## How The Data/Feedback will be used.
 We will look at the average ratings of each element of the game and the specific feedback to see what elements work and what needs to be looked at, the team will discuss this feedback and determine as a group what needs to change or improve.
 
