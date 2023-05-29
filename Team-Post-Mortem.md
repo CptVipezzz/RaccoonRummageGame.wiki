@@ -20,3 +20,5 @@
 * Finalising a simple design and adding ideas once complete (don't overload with concepts/ work)
 * Consistent follow-ups outside of meetings
 * Giving each other constructive criticism for the entire project
+
+### Post Mortem was a collaborative effort from the entire team
