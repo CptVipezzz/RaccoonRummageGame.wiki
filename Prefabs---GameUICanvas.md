@@ -7,11 +7,12 @@ the game UI prefab is [_GameUICanvas_] prefab found in the project. it contains 
 * The first 'child' is the in game user interface that is displayed while the game is playing.
 * the second is the PauseMenu and is by default hidden, this game object is dispalyed when the player presses the [Escape] button.
 * Thirdly is the LossScreen and is by default hidden, this object is displayed when the player loses the game.
-* Lastly is the WinScreen and is by default hidden, this object is displayed when the player wins the game. 
+* Fourth is the WinScreen and is by default hidden, this object is displayed when the player wins the game.
+* Lastly is the PopUps and it contains all of the various pop ups goups
 
  
 ## Canvas Object
-This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below.
+This object has one script with fields that need to be filled once added too a scene in order to function, and should be filled out as shown in the image below. (image outdated)
 
 ![CanvasInspector](https://user-images.githubusercontent.com/127725281/236401768-539a5792-82ae-4878-8792-efcd2af3a407.png)
 
@@ -33,10 +34,10 @@ Fields such as Score Text require you to drag the relevent object from the scene
 * _ClockFace_ needs the ClockImg UI element found as a child of ClockFace which itself is a child of GameUI (this will be filled out by default)
 * _Detected_ needs the DetectedImg UI element found as a child of StealthMeter which is itself a child of GameUI (this will be filled out by default)
 * _Hidden_ needs the HiddenImg UI element found as a child of StealthMeter which is itself a child of GameUI (this will be filled out by default)
-* _Alarm_ needs the AlarmImg UI element found as a child of DetectedPop which itself is a child of PopUps (this will be filled out by default)
+* _Alarm_ needs the DetectedPop group UI element found as a child of PopUps (this will be filled out by default)
 * _GameUI_ needs the GameUI object found as a child of the GameUICanvas (this will be filled out by default)
-* _PickUpPopUp_ needs the PickUpPopImg UI element which is found as a child of PickUpPop which itself is a child of PopUps (this will be filled out by default)
-* _MinimumFoodPopUp_ needs the CanLeavePopImg which is a child of CanLeavePop which itself is a child of PopUps (this will be filled out by default) 
+* _PickUpPopUp_ needs the PickUpPop group UI element which is found as a child of PopUps (this will be filled out by default)
+* _MinimumFoodPopUp_ needs the CanLeavePop group which is a child of  PopUps (this will be filled out by default) 
 * _Slider_ needs the UIStealthBar which is found as a child of the Stealth meter group which itself is child of GameUI (this will be filled out by default)
 * _MaxTime_ is the time the player has to complete the level and is entered in seconds (this is 300 or 5 minuets by default)
 * _TimerOn_ is used for debugging and displays if the timer is currently active
