@@ -19,7 +19,7 @@ Fields such as Score Text require you to drag the relevent object from the scene
 
 ## UI Controller script
 
-![UIControllerScript](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725281/54df9771-6845-4585-a4ee-a305abd5d9cc)
+![UIControllerScript](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725281/cab38d60-6b03-4888-98d9-c618191e9a4b)
 
 * The _Score Text_ field needs the ScoreText object located in the hierarchy as a child of the GameUI which is a child of GameUICanvas (this will be filled out by default)
 * The _Timer Text_ field needs the TimerText object located in the hierarchy as a child of the GameUI which is a child of GameUICanvas (this will be filled out by default)
