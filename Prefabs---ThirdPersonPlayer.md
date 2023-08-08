@@ -28,7 +28,7 @@ The Tag and Layer fields at the top of the Inspector under the [_ThirdPersonPlay
 
 * The _Controller_ field needs the _Character Controller_ component located in the inspector of the ThirdPersonPlayer object (This field should be filled by default).
 * The _Cam_ field needs to have a camera from the scene to be added to it, the MainCamera prefab is required in this field (this field will be empty by default).
-* The _Speed_ field dicates the speed at which the player moves (default for this is six).
+* The _Speed_ field dicates the speed at which the player moves (default for this is 25).
 * _Turn Speed_ dictates the speed at which the player rotates towards a new direction (default for this is 0.1).
 
 ### the script used for interacting with interactable objects.
@@ -36,7 +36,7 @@ The Tag and Layer fields at the top of the Inspector under the [_ThirdPersonPlay
 ![InteractorScript](https://user-images.githubusercontent.com/127725281/234534311-029a0d74-8b43-4c9f-9f16-2772d500c480.png)
 
 * The _Interaction Point_ field requires the InteractionPoint object found in the hierarchy and works as discribed above, this object dictates the center of the Interaction Point Radius. Changing the position of the InteractionPoint object changes this position (should be filled by default).
-* _Interaction Point Radius_ is the radius within which in interactable object can be interacted with this radius is show in the scene as a red wire sphere eminating from the point specified by the _InteractionPoint_ object (default for this is 0.75).
+* _Interaction Point Radius_ is the radius within which in interactable object can be interacted with this radius is show in the scene as a red wire sphere eminating from the point specified by the _InteractionPoint_ object (default for this is 1.5).
 * _Interactable Mask_ is a drop down menu which lsts all of the layer masks and is used to diferencate an interactable object with any other (this filed should read Interactable by default).
 * The _Num Found_ field is used for debugging and will display the number a interactable objects currently within the Interaction Point Radius (will be 0 unless an interactable object is within the radius).
 * The _Interaction Prompt_UI_ requires the Canvas object found as a child of the ThirdPersonPlayer prefab within the hierarchy, it is used to display the interacction prompt UI (this should be filled by default).
