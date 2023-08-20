@@ -24,6 +24,14 @@ Below is the concept art of the first level suburbian map
 ![Basic block level concepts](https://user-images.githubusercontent.com/127725426/235846834-9ca088ea-7ee1-47e6-9fd4-4bf232b0b59a.jpg)
 (Brianna)
 
+### Level 1 Revised Concept
+Below is the revised concept for a suburban level, loosely based off of real town plans.
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/4349fafa-b9c2-44a9-8789-bb8d23c712cd)
+
+### Level 2 Revised Concept
+This is a potential forest level intended to be developed after PGF. The player enters through bushes in the top corner, and will complete the level after escaping through the hills/ mountains down below.
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/547b0a41-1d20-4b72-bd7c-70b684ba431a)
+
 ## Menu Concept Art
 
 ### Main Menu
