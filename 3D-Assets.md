@@ -6,6 +6,7 @@ As of semester one, the player character takes the form of a low-poly raccoon. T
 ![RaccoonBack](https://user-images.githubusercontent.com/126376028/235001459-aaf7dc4e-d8ed-4924-87f9-b93874f61a5d.png)
 
 The raccoon model has changed for semester two, being slightly more detailed with a more complex texture and stockier build.
+
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/86eb0a14-240c-4660-ae3b-1811fa6356ac)
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/97828cb1-2da0-4c2f-87f6-88789eb808ad)
 
@@ -36,17 +37,23 @@ The food again, follows the low-poly style, with basic lambert materials attache
 # Animals
 There are now three enemy animals in the first level.
 One being an american opossum:
+
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/18a1d7db-a638-405d-a723-29eb49d86312)
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/6ef6e367-f0af-4e75-b5bb-589f4283bef4)
+
 This enemy is set up at different points and will patrol a small region of the level, draining concealment if the player gets in its line of vision.
 
 The second being based off a borzoi dog:
+
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/ef60fee5-1c62-4de3-8221-2ac094d23a7e)
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/b7d97581-2949-4b55-9307-46e3c733c32f)
+
 The borzoi is a stationary enemy that stands up and barks if it sees the raccoon.
 
 The final enemy of the first level is a pigeon:
+
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/0d0c7dc5-5bcc-4466-bf91-ef01af404f97)
 ![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/65971c94-816d-420a-bf21-aa7e17e2d88a)
+
 This enemy has a small range that, when entered, will cause them to fly off and drain the player's concealment.
 
