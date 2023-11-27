@@ -4,10 +4,7 @@ The main character:
 * Raccoon
 ### Other animals include:
 * Dog
-* Cat
-* Red Panda
-* Fox
-* Rats
+* Opossum
 * Birds
 
 ## Food
@@ -59,11 +56,11 @@ Character animations:
 
 ## UI menus
 * Title menu
-* Options menu?
-* Pause menu?
+* Options menu
+* Pause menu
 * Scoreboard
-* "You got caught" Screen
-* "Good job!" Screen
+* Win Screen
+* Lose Screen
 
 ## Specific UI for mini games
 ### Rummage!
