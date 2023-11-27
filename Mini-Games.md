@@ -1,12 +1,11 @@
-# Rummage! Mini game ideas (Stretch goal):
+# Rummage! Mini games:
 
-Brianna:
-A "sorting" game where you sort out wrappers/tin cans and actual food (You obvs want the actual food)
-![image](https://user-images.githubusercontent.com/127725426/231442358-7d912107-f74b-4395-b1fd-6df4a3af20c0.png)
+Player will press 'e' as fast as possible to keep up with the draining score, if they manage to fill the bar before the time limit they will receive five points. Player will not be able to rummage the same bin.
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/23082369-e027-4637-8628-1252570fbdce)
 
-A stacking game, where you stack your trash wihtout it falling (Has a bar where it can get too heavy - fit in a time limit)
-![image](https://user-images.githubusercontent.com/127725426/231442819-a3812a7e-af5e-41ca-be3d-4c3e4cc07c34.png)
 
-Fast/Slow search minigame
-While the player is rummaging an alert/attention/danger bar slowly builds up, when full the player will be chased/kicked out of the trash, the player can search faster but this causes the bar to fill faster/ have a chance to jump up, this is a trade-off to finding more trash because of the faster speed, creating a risk/reward dynamic. (Can discuss actual values and times later)
+Player will press 'e' when arrow is pointing at correct position. They will receive five points for beating this mini game, and will not be able to rummage the same bin.
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/ddddf5ee-aa54-49e3-bd94-353e94e32246)
 
+
+Mini games are decided at random when players interact with bins. 
