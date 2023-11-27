@@ -18,7 +18,3 @@ Other animal NPCs should all have at least 2 idle animations:
 1. A normal idle for when they are just existing and not being interacted with.
 2. a variant idles when the Main character interacts with them.
 * Certain characters will also have additional animations (Stretch goal)
-### Humans(Stretch Goal):
-* "Searching" animation: The human characters do a simple walk while roaming around with a slight look side to side.
-* Spotting animation(s): The human characters either point at or stagger back when spotting The Raccoon.
-* Chasing Animation(s): The Human characters preform a run animation when they chase after The Raccoon.
