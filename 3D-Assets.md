@@ -1,10 +1,13 @@
 # Player Character: The Raccoon
-The player character takes the form of a low-poly styled Raccoon, The model is slightly  
-anthropomorphized with simple mitten hands, simple boot-style feet and a bipedal stance/posture, this is also reflected in the rigging and animations which are focused on adding a human feel to the overall design. The simple style of the head means there is no face to emote, the tail will be used in its place in order to help better convey a particular emotion.
+As of semester one, the player character takes the form of a low-poly raccoon. The model is slightly anthropomorphized with simple mitten hands, simple boot-style feet and a bipedal stance/posture, this is also reflected in the rigging and animations which are focused on adding a human feel to the overall design. The simple style of the head means there is no face to emote, the tail will be used in its place in order to help better convey a particular emotion.
 
 ![RaccoonFront](https://user-images.githubusercontent.com/126376028/235001408-003bf261-3aed-44bc-8faa-3209d64badd9.png)
 ![RaccoonAngle](https://user-images.githubusercontent.com/126376028/235001428-11b35cf3-9b1a-4937-a0cc-be0310a70d74.png)
 ![RaccoonBack](https://user-images.githubusercontent.com/126376028/235001459-aaf7dc4e-d8ed-4924-87f9-b93874f61a5d.png)
+
+The raccoon model has changed for semester two, being slightly more detailed with a more complex texture and stockier build.
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/86eb0a14-240c-4660-ae3b-1811fa6356ac)
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/97828cb1-2da0-4c2f-87f6-88789eb808ad)
 
 # Buildings/ Houses
 The buildings are compromised of houses (of different layouts, and some being copy pasted with different colours), as well as buildings you'd see in a city (such as office buildings, bakeries, grocery stores etc.). These are scaled up when put into Unity, (from centimetres to metres). The style of these buildings are kept consistent with the rest of the assets and the raccoon character (low poly). These buildings are not interactable (the player cannot go inside these buildings), they are more for visual aesthetic and to build a "city" feeling for the game at this point in time. Below are examples of the assets currently made in the game, all with a basic lambert block colour. The models consist of separate parts (windows/doors) moved against the basic building block (the cubes/rectangles). 
@@ -30,9 +33,20 @@ The food again, follows the low-poly style, with basic lambert materials attache
 
 
 
-# Animal and People assets
-For now, the animal and people assets are spheres and cubes in game. The stretch goal is to have actual 3d models of animals and people, that have been rigged and have simple walking animations. For now, they have a simple path that goes back and forth from one point to another. 
+# Animals
+There are now three enemy animals in the first level.
+One being an american opossum:
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/18a1d7db-a638-405d-a723-29eb49d86312)
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/6ef6e367-f0af-4e75-b5bb-589f4283bef4)
+This enemy is set up at different points and will patrol a small region of the level, draining concealment if the player gets in its line of vision.
 
+The second being based off a borzoi dog:
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/ef60fee5-1c62-4de3-8221-2ac094d23a7e)
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/b7d97581-2949-4b55-9307-46e3c733c32f)
+The borzoi is a stationary enemy that stands up and barks if it sees the raccoon.
 
-
+The final enemy of the first level is a pigeon:
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/0d0c7dc5-5bcc-4466-bf91-ef01af404f97)
+![image](https://github.com/CptVipezzz/RaccoonRummageGame/assets/127725251/65971c94-816d-420a-bf21-aa7e17e2d88a)
+This enemy has a small range that, when entered, will cause them to fly off and drain the player's concealment.
 
